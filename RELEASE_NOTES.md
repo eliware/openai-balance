@@ -1,5 +1,11 @@
 # Release Notes
 
+## 15.1.0 — 2026-11-03
+
+### Fixed
+
+- Sort credit history rows by start date.
+
 ## 15.0.1 — 2026-10-28
 
 ### Added

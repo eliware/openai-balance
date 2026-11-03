@@ -1,6 +1,6 @@
 {
   "name": "@eliware/openai-balance",
-  "version": "15.0.1",
+  "version": "15.1.0",
   "type": "module",
   "description": "Show the current OpenAI credit balance in one terminal line.",
   "keywords": [
@@ -47,7 +47,7 @@
     "@eliware/common": "^15.0.1"
   },
   "devDependencies": {
-    "@eliware/test": "^15.0.1"
+    "@eliware/test": "^15.1.0"
   },
   "jest": {
     "testEnvironment": "node",
