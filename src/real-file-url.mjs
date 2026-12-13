@@ -5,4 +5,4 @@ function toRealFileUrl(filePath) {
   return pathToFileURL(fsSync.realpathSync(filePath)).href;
 }
 
-export { toRealFileUrl };
+export default toRealFileUrl;

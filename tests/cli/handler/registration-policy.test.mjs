@@ -1,6 +1,6 @@
 import { describe, expect, test } from "@jest/globals";
 
-import { createCliRegistrationPolicy } from "../../../src/cli/handler/registration-policy.mjs";
+import createCliRegistrationPolicy from "../../../src/cli/handler/registration-policy.mjs";
 
 describe("CLI handler registration policy", () => {
   test("provides registered events and event-policy handlers", () => {

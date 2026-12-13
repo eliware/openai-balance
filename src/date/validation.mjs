@@ -4,4 +4,4 @@ function isValidDateSeconds(seconds) {
   return !Number.isNaN(date.getTime());
 }
 
-export { isValidDateSeconds };
+export default isValidDateSeconds;

@@ -26,4 +26,5 @@ function createDefaultFlags() {
   return Object.fromEntries(cliOptions.map(({ name }) => [name, false]));
 }
 
-export { cliOptions, createDefaultFlags };
+export { cliOptions };
+export default createDefaultFlags;

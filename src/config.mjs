@@ -1,8 +1,8 @@
 import os from "node:os";
 import process from "node:process";
 
-import { getConfigPaths } from "./config/paths.mjs";
-import { loadEnvFile } from "./env/file-reader.mjs";
+import getConfigPaths from "./config/paths.mjs";
+import loadEnvFile from "./env/file-reader.mjs";
 import { projectRoot } from "./paths.mjs";
 
 async function loadConfigEnvFile({
@@ -20,4 +20,4 @@ async function loadConfigEnvFile({
   return envFile;
 }
 
-export { loadConfigEnvFile };
+export default loadConfigEnvFile;

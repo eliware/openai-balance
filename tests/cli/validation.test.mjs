@@ -1,6 +1,6 @@
 import { describe, expect, test } from "@jest/globals";
 
-import { validateCliFlags } from "../../src/cli/validation.mjs";
+import validateCliFlags from "../../src/cli/validation.mjs";
 
 describe("CLI flag validation", () => {
   test.each([

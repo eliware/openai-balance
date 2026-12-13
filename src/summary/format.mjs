@@ -1,6 +1,6 @@
-import { formatCombinedRows } from "./combined.mjs";
-import { formatNanoRows } from "./nano.mjs";
-import { formatUsdRows } from "./usd.mjs";
+import formatCombinedRows from "./combined.mjs";
+import formatNanoRows from "./nano.mjs";
+import formatUsdRows from "./usd.mjs";
 
 function formatSummaryRows(grants, { combined = false, nanoDollars = false } = {}) {
   return combined
@@ -10,4 +10,4 @@ function formatSummaryRows(grants, { combined = false, nanoDollars = false } = {
       : formatUsdRows(grants);
 }
 
-export { formatSummaryRows };
+export default formatSummaryRows;

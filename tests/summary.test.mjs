@@ -1,6 +1,6 @@
 import { describe, expect, test } from "@jest/globals";
 
-import { formatSummary } from "../src/summary.mjs";
+import formatSummary from "../src/summary.mjs";
 import { readExampleSummary } from "../test-fixtures/helpers.mjs";
 
 describe("credit history formatting", () => {

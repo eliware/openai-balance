@@ -10,4 +10,4 @@ function formatHelp() {
   ].join("\n");
 }
 
-export { formatHelp };
+export default formatHelp;

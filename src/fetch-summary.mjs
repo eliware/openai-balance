@@ -5,4 +5,4 @@ async function fetchSummary(endpoint, authHeader, { signal, fetchFn = fetch } = 
   });
 }
 
-export { fetchSummary };
+export default fetchSummary;

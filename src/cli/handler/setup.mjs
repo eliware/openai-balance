@@ -1,6 +1,6 @@
 import process from "node:process";
 
-import { registerCliHandlers } from "../handlers.mjs";
+import registerCliHandlers from "../handlers.mjs";
 
 function setupCliHandlers({
   processObj = process,
@@ -15,4 +15,4 @@ function setupCliHandlers({
   };
 }
 
-export { setupCliHandlers };
+export default setupCliHandlers;

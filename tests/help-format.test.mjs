@@ -1,6 +1,6 @@
 import { describe, expect, test } from "@jest/globals";
 
-import { formatHelp } from "../src/help-format.mjs";
+import formatHelp from "../src/help-format.mjs";
 
 describe("help formatter", () => {
   test("renders the CLI usage text", () => {

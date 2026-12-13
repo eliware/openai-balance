@@ -1,5 +1,5 @@
 import fs from "node:fs/promises";
-import { parseEnvContents } from "./parser.mjs";
+import parseEnvContents from "./parser.mjs";
 
 async function loadEnvFile(filePath, readFile = fs.readFile) {
   try {
@@ -13,4 +13,4 @@ async function loadEnvFile(filePath, readFile = fs.readFile) {
   }
 }
 
-export { loadEnvFile };
+export default loadEnvFile;

@@ -5,4 +5,4 @@ function redactErrorMessage(error, authHeader) {
   return redactText(String(message), { secrets: authHeader ? [authHeader] : [] });
 }
 
-export { redactErrorMessage };
+export default redactErrorMessage;

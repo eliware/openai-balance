@@ -1,7 +1,7 @@
-import { toOneLineMessage } from "../../one-line-message.mjs";
+import toOneLineMessage from "../../one-line-message.mjs";
 
 function formatCliHandlerMessage(message) {
   return `OpenAI credit balance: ${toOneLineMessage(message)}`;
 }
 
-export { formatCliHandlerMessage };
+export default formatCliHandlerMessage;

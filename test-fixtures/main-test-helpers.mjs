@@ -1,6 +1,6 @@
 import { expect } from "@jest/globals";
 
-import { main } from "../src/main.mjs";
+import main from "../src/main.mjs";
 import { createRecorder, makeResponse, repoRoot } from "./helpers.mjs";
 
 function mainOptions(recorder, overrides = {}) {

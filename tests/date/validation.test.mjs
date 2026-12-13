@@ -1,6 +1,6 @@
 import { describe, expect, test } from "@jest/globals";
 
-import { isValidDateSeconds } from "../../src/date/validation.mjs";
+import isValidDateSeconds from "../../src/date/validation.mjs";
 
 describe("date validation", () => {
   test("accepts valid epoch seconds", () => {

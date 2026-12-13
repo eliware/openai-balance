@@ -1,7 +1,7 @@
 import { describe, expect, test } from "@jest/globals";
 import { EventEmitter } from "node:events";
 
-import { setupCliHandlers } from "../../../src/cli/handler/setup.mjs";
+import setupCliHandlers from "../../../src/cli/handler/setup.mjs";
 
 describe("CLI handler setup", () => {
   test("registers handlers with the supplied process and policy", () => {

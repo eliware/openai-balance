@@ -1,4 +1,5 @@
-import { cliOptions, createDefaultFlags } from "./options.mjs";
+import { cliOptions } from "./options.mjs";
+import createDefaultFlags from "./options.mjs";
 
 const shortFlagMap = Object.fromEntries(cliOptions.map(({ name, short }) => [short, name]));
 const longFlagMap = Object.fromEntries(cliOptions.map(({ name, long }) => [long, name]));
@@ -50,4 +51,4 @@ function parseCliArgs(inputArgv) {
   };
 }
 
-export { parseCliArgs };
+export default parseCliArgs;

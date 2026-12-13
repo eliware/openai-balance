@@ -1,6 +1,6 @@
-import { normalizeSummaryGrants } from "./summary/data.mjs";
-import { formatTable } from "./table.mjs";
-import { formatSummaryRows } from "./summary/format.mjs";
+import normalizeSummaryGrants from "./summary/data.mjs";
+import formatTable from "./table.mjs";
+import formatSummaryRows from "./summary/format.mjs";
 
 function formatSummary(summary, { combined = false, nanoDollars = false } = {}) {
   const grants = normalizeSummaryGrants(summary);
@@ -8,4 +8,4 @@ function formatSummary(summary, { combined = false, nanoDollars = false } = {}) 
   return formatTable(formatted.headers, formatted.rows);
 }
 
-export { formatSummary };
+export default formatSummary;

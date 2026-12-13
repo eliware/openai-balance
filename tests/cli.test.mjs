@@ -2,7 +2,7 @@ import { describe, expect, test } from "@jest/globals";
 import { EventEmitter } from "node:events";
 import { pathToFileURL } from "node:url";
 
-import { cli } from "../src/cli.mjs";
+import cli from "../src/cli.mjs";
 import { cliPath, repoRoot } from "../test-fixtures/helpers.mjs";
 
 describe("cli entrypoint", () => {

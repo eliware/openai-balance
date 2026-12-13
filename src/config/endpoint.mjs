@@ -13,4 +13,4 @@ function isHttpsEndpoint(endpoint) {
   }
 }
 
-export { isHttpsEndpoint };
+export default isHttpsEndpoint;

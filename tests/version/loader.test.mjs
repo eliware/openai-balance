@@ -1,14 +1,14 @@
 import { describe, expect, jest, test } from "@jest/globals";
 
-import { loadPackageVersion } from "../../src/version/loader.mjs";
+import loadPackageVersion from "../../src/version/loader.mjs";
 
 describe("package version loader", () => {
   const readFile = jest.fn(async () => '{"version":"15.1.0"}');
   test.each([
-    ["default dependencies", undefined],
-    ["an injected reader", { scriptDir: "package-root", readFile }],
-  ])("loads the package version with %s", async (dependencyName, options) => {
-    await expect(loadPackageVersion(options)).resolves.toBe("15.1.0");
+    ["default dependencies", undefined, "19.0.0"],
+    ["an injected reader", { scriptDir: "package-root", readFile }, "15.1.0"],
+  ])("loads the package version with %s", async (dependencyName, options, expected) => {
+    await expect(loadPackageVersion(options)).resolves.toBe(expected);
 
     if (dependencyName === "an injected reader") {
       expect(readFile).toHaveBeenCalledWith(expect.stringContaining("package.json"), "utf8");

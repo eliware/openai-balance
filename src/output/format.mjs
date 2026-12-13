@@ -1,6 +1,8 @@
-import { extractBalance } from "../balance.mjs";
-import { formatBalance, formatCombinedBalance, formatNanoDollars } from "../balance-format.mjs";
-import { formatSummary } from "../summary.mjs";
+import extractBalance from "../balance.mjs";
+import formatBalance from "../balance-format.mjs";
+import formatCombinedBalance from "../combined-balance-format.mjs";
+import formatNanoDollars from "../nano-balance-format.mjs";
+import formatSummary from "../summary.mjs";
 
 function formatOutput(summary, flags) {
   if (flags.summary) {
@@ -22,4 +24,4 @@ function formatOutput(summary, flags) {
       : formatBalance(balance);
 }
 
-export { formatOutput };
+export default formatOutput;

@@ -1,6 +1,6 @@
 import { describe, expect, test } from "@jest/globals";
 
-import { printOutput } from "../src/output.mjs";
+import printOutput from "../src/output.mjs";
 
 const summary = {
   total_available: 1.23,

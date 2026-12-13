@@ -1,7 +1,7 @@
 import { describe, expect, jest, test } from "@jest/globals";
 import { EventEmitter } from "node:events";
 
-import { registerRequestCancellation } from "../src/request-cancellation.mjs";
+import registerRequestCancellation from "../src/request-cancellation.mjs";
 
 describe("request cancellation", () => {
   test("registers and removes signal handlers", () => {

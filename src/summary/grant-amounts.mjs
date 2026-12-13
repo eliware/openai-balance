@@ -12,4 +12,4 @@ function normalizeGrantAmounts(grant) {
   return { granted, used };
 }
 
-export { normalizeGrantAmounts };
+export default normalizeGrantAmounts;

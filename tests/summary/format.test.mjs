@@ -1,6 +1,6 @@
 import { describe, expect, test } from "@jest/globals";
 
-import { formatSummaryRows } from "../../src/summary/format.mjs";
+import formatSummaryRows from "../../src/summary/format.mjs";
 
 const grants = [{ effectiveAt: 0, expiresAt: null, granted: 2, used: 1, available: 1 }];
 

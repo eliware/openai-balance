@@ -1,14 +1,16 @@
 {
   "name": "@eliware/openai-balance",
-  "version": "15.1.0",
+  "version": "19.0.0",
   "type": "module",
-  "description": "Show the current OpenAI credit balance in one terminal line.",
+  "description": "Lets OpenAI account users view available billing credits from a configured endpoint in a command-line tool.",
   "keywords": [
+    "account-usage",
+    "api",
+    "billing",
+    "cli",
+    "credit-balance",
     "openai",
-    "balance",
-    "credits",
-    "terminal",
-    "cli"
+    "terminal"
   ],
   "private": false,
   "publishConfig": {
@@ -44,10 +46,10 @@
     "node": ">=26"
   },
   "dependencies": {
-    "@eliware/common": "^15.0.1"
+    "@eliware/common": "^19.0.0"
   },
   "devDependencies": {
-    "@eliware/test": "^15.1.0"
+    "@eliware/test": "^19.0.0"
   },
   "jest": {
     "testEnvironment": "node",
@@ -96,7 +98,7 @@
     "url": "https://github.com/eliware/openai-balance/issues"
   },
   "eliware": {
-    "id": "E-1140",
+    "id": "E-2030",
     "apply": [
       "general",
       "application",

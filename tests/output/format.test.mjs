@@ -1,6 +1,6 @@
 import { describe, expect, test } from "@jest/globals";
 
-import { formatOutput } from "../../src/output/format.mjs";
+import formatOutput from "../../src/output/format.mjs";
 
 describe("output formatter", () => {
   test("formats JSON with stable indentation", () => {

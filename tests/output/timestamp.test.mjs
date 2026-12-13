@@ -1,6 +1,6 @@
 import { describe, expect, test } from "@jest/globals";
 
-import { formatTimestampedOutput } from "../../src/output/timestamp.mjs";
+import formatTimestampedOutput from "../../src/output/timestamp.mjs";
 
 describe("timestamped output formatter", () => {
   test("adds the supplied time to a balance line", () => {

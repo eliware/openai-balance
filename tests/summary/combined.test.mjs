@@ -1,6 +1,6 @@
 import { describe, expect, test } from "@jest/globals";
 
-import { formatCombinedRows } from "../../src/summary/combined.mjs";
+import formatCombinedRows from "../../src/summary/combined.mjs";
 
 describe("combined summary rows", () => {
   test("formats USD and nano-dollar values", () => {

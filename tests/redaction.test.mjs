@@ -1,6 +1,6 @@
 import { describe, expect, test } from "@jest/globals";
 
-import { redactErrorMessage } from "../src/redaction.mjs";
+import redactErrorMessage from "../src/redaction.mjs";
 
 describe("error redaction", () => {
   test("redacts the configured authorization header", () => {

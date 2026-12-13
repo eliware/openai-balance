@@ -1,5 +1,5 @@
 import { registerSignals } from "@eliware/common";
-import { signalExitCodes } from "./signal-exit-codes.mjs";
+import signalExitCodes from "./signal-exit-codes.mjs";
 
 function registerRequestCancellation({ processObj, setExitCode }) {
   const abortController = new AbortController();
@@ -22,4 +22,4 @@ function registerRequestCancellation({ processObj, setExitCode }) {
   };
 }
 
-export { registerRequestCancellation };
+export default registerRequestCancellation;

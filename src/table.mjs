@@ -9,4 +9,4 @@ function formatTable(headers, rows) {
   return [renderRow(headers), separator, ...rows.map(renderRow)].join("\n");
 }
 
-export { formatTable };
+export default formatTable;

@@ -1,7 +1,7 @@
-version: "15.0"
+version: "19.0"
 description: Lists work outside the scope of the OpenAI balance utility.
 directives:
-  - id: E-1140.1
+  - id: E-2030.1
     dos:
       - Keep account administration outside this utility.
       - Keep private release procedures outside this utility.

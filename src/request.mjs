@@ -1,7 +1,7 @@
 import process from "node:process";
 
-import { fetchSummary } from "./fetch-summary.mjs";
-import { registerRequestCancellation } from "./request-cancellation.mjs";
+import fetchSummary from "./fetch-summary.mjs";
+import registerRequestCancellation from "./request-cancellation.mjs";
 
 async function requestSummary(
   endpoint,
@@ -32,4 +32,4 @@ async function requestSummary(
   }
 }
 
-export { requestSummary };
+export default requestSummary;

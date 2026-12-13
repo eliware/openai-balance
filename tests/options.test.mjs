@@ -1,6 +1,7 @@
 import { describe, expect, test } from "@jest/globals";
 
-import { cliOptions, createDefaultFlags } from "../src/options.mjs";
+import { cliOptions } from "../src/options.mjs";
+import createDefaultFlags from "../src/options.mjs";
 
 describe("CLI option definitions", () => {
   test("defines each supported option and its help text", () => {

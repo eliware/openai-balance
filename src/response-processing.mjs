@@ -1,4 +1,4 @@
-import { classifyResponse } from "./response/classify.mjs";
+import classifyResponse from "./response/classify.mjs";
 
 async function processResponse(response) {
   const classification = classifyResponse(response);
@@ -6,4 +6,4 @@ async function processResponse(response) {
   return { summary: await response.json() };
 }
 
-export { processResponse };
+export default processResponse;

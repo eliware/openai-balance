@@ -1,6 +1,6 @@
 import { describe, expect, test } from "@jest/globals";
 
-import { formatDate } from "../src/date-format.mjs";
+import formatDate from "../src/date-format.mjs";
 
 describe("date formatting", () => {
   test("formats epoch seconds as a date", () => {

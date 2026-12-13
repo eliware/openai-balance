@@ -1,16 +1,16 @@
-import { parseCliArgs } from "./args.mjs";
-import { loadConfigEnvFile } from "./config.mjs";
-import { getConfigValue } from "./config/values.mjs";
-import { handleCliValidation } from "./cli/validation-handler.mjs";
-import { runCliCommand } from "./cli/command.mjs";
-import { getCliArgs } from "./cli/argv.mjs";
-import { fail } from "./cli/handler/fail.mjs";
-import { isHttpsEndpoint } from "./config/endpoint.mjs";
-import { printOutput } from "./output.mjs";
+import parseCliArgs from "./args.mjs";
+import loadConfigEnvFile from "./config.mjs";
+import getConfigValue from "./config/values.mjs";
+import handleCliValidation from "./cli/validation-handler.mjs";
+import runCliCommand from "./cli/command.mjs";
+import getCliArgs from "./cli/argv.mjs";
+import fail from "./cli/handler/fail.mjs";
+import isHttpsEndpoint from "./config/endpoint.mjs";
+import printOutput from "./output.mjs";
 import { projectRoot } from "./paths.mjs";
-import { requestSummary } from "./request.mjs";
-import { redactErrorMessage } from "./redaction.mjs";
-import { processResponse } from "./response-processing.mjs";
+import requestSummary from "./request.mjs";
+import redactErrorMessage from "./redaction.mjs";
+import processResponse from "./response-processing.mjs";
 
 async function main({
   processObj = process,
@@ -70,4 +70,4 @@ async function main({
   }
 }
 
-export { fail, main };
+export default main;

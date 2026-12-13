@@ -1,6 +1,6 @@
 import { describe, expect, test } from "@jest/globals";
-import { isCliEntryPoint } from "../../src/cli/entry.mjs";
-import { toRealFileUrl } from "../../src/real-file-url.mjs";
+import isCliEntryPoint from "../../src/cli/entry.mjs";
+import toRealFileUrl from "../../src/real-file-url.mjs";
 import { cliPath } from "../../test-fixtures/helpers.mjs";
 
 describe("CLI entry detection", () => {

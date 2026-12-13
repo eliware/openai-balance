@@ -7,4 +7,4 @@ function extractBalance(summary) {
   return value;
 }
 
-export { extractBalance };
+export default extractBalance;

@@ -1,7 +1,7 @@
 import { describe, expect, jest, test } from "@jest/globals";
 
-import { handleCliValidation } from "../../src/cli/validation-handler.mjs";
-import { createDefaultFlags } from "../../src/options.mjs";
+import handleCliValidation from "../../src/cli/validation-handler.mjs";
+import createDefaultFlags from "../../src/options.mjs";
 
 describe("CLI validation handler", () => {
   test("continues when flags pass validation", () => {

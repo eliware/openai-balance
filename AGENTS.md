@@ -31,7 +31,7 @@ Prevent exposure of credentials and tokens. Use placeholder credentials in examp
 
 ## Changes
 
-Update user documentation and release notes for user-visible changes.
+Update the focused tests and user documentation when you change application behavior.
 
 ## Application
 
@@ -40,13 +40,11 @@ Run focused tests first during development.
 Run one test file with `npm test -- tests/path/to/example.test.mjs`.
 Run multiple test files with `npm test -- tests/path/to/first.test.mjs tests/path/to/second.test.mjs`.
 Prevent repeated full-suite runs during development.
-Run the full `npm test` suite for final validation before a commit, milestone, or release.
+Run the full `npm test` suite for final validation before a commit.
 
 ## CLI
 
 Use `openai-balance --help` to show command options.
 Use `openai-balance --version` to show the package version.
 
-## npm publication
-
-The public package is `@eliware/openai-balance`. Require release approval before publication.
+Require release approval before publication of `@eliware/openai-balance`.

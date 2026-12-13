@@ -1,6 +1,6 @@
 import { describe, expect, test } from "@jest/globals";
 
-import { formatNanoValue } from "../../src/nano-dollar/format.mjs";
+import formatNanoValue from "../../src/nano-dollar/format.mjs";
 
 describe("nano-dollar formatter", () => {
   test.each([

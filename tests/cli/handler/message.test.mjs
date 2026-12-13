@@ -1,6 +1,6 @@
 import { describe, expect, test } from "@jest/globals";
 
-import { formatCliHandlerMessage } from "../../../src/cli/handler/message.mjs";
+import formatCliHandlerMessage from "../../../src/cli/handler/message.mjs";
 
 describe("CLI handler message formatting", () => {
   test("adds the CLI prefix and replaces line breaks", () => {

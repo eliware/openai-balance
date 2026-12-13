@@ -1,5 +1,5 @@
-import { setupCliHandlers } from "./handler/setup.mjs";
-import { main } from "../main.mjs";
+import setupCliHandlers from "./handler/setup.mjs";
+import main from "../main.mjs";
 
 async function runCli({ processObj, argv, ...mainOptions }) {
   const { setExitCode, handlers } = setupCliHandlers({ ...mainOptions, processObj });
@@ -10,4 +10,4 @@ async function runCli({ processObj, argv, ...mainOptions }) {
   }
 }
 
-export { runCli };
+export default runCli;

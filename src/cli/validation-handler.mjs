@@ -1,4 +1,4 @@
-import { validateCliFlags } from "./validation.mjs";
+import validateCliFlags from "./validation.mjs";
 
 function handleCliValidation(flags, reportFailure) {
   const validationError = validateCliFlags(flags);
@@ -7,4 +7,4 @@ function handleCliValidation(flags, reportFailure) {
   return false;
 }
 
-export { handleCliValidation };
+export default handleCliValidation;

@@ -1,6 +1,6 @@
 import { describe, expect, test } from "@jest/globals";
 
-import { fetchSummary } from "../src/fetch-summary.mjs";
+import fetchSummary from "../src/fetch-summary.mjs";
 
 describe("summary fetch transport", () => {
   test("sends the endpoint, authorization, accept header, and signal", async () => {

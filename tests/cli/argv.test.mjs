@@ -1,6 +1,6 @@
 import { describe, expect, test } from "@jest/globals";
 
-import { getCliArgs } from "../../src/cli/argv.mjs";
+import getCliArgs from "../../src/cli/argv.mjs";
 
 describe("CLI argument source", () => {
   test("uses supplied arguments", () => {

@@ -1,10 +1,12 @@
 # Release Notes
 
-## 15.1.0 — 2026-11-03
+## 19.0.0 — 2026-12-13
 
-### Fixed
+### Changed
 
 - Sort credit history rows by start date.
+- Add a NAS Knit deployment target.
+- Set the launcher file's executable bit.
 
 ## 15.0.1 — 2026-10-28
 

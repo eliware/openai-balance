@@ -1,7 +1,7 @@
 import { describe, expect, test } from "@jest/globals";
 import { EventEmitter } from "node:events";
 
-import { runCli } from "../../src/cli/runner.mjs";
+import runCli from "../../src/cli/runner.mjs";
 import { repoRoot } from "../../test-fixtures/helpers.mjs";
 
 describe("CLI runner", () => {

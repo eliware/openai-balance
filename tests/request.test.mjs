@@ -1,7 +1,7 @@
 import { describe, expect, jest, test } from "@jest/globals";
 import { EventEmitter } from "node:events";
 
-import { requestSummary } from "../src/request.mjs";
+import requestSummary from "../src/request.mjs";
 
 describe("balance request lifecycle", () => {
   test("sends authorization and JSON headers with an abort signal", async () => {

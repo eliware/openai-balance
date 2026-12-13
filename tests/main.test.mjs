@@ -1,7 +1,7 @@
 import { describe, expect, jest, test } from "@jest/globals";
 import { EventEmitter } from "node:events";
 
-import { main } from "../src/main.mjs";
+import main from "../src/main.mjs";
 import { createRecorder, makeResponse, repoRoot } from "../test-fixtures/helpers.mjs";
 import { expectMainFailure, mainOptions } from "../test-fixtures/main-test-helpers.mjs";
 
@@ -29,7 +29,7 @@ describe("main orchestration", () => {
 
   test.each([
     [["--help"], "Usage: openai-balance"],
-    [["--version"], "15.1.0"],
+    [["--version"], "19.0.0"],
   ])("prints information for %s", async (argv, expected) => {
     const recorder = createRecorder();
     await expect(main(mainOptions(recorder, { argv }))).resolves.toBe(true);
@@ -38,7 +38,7 @@ describe("main orchestration", () => {
 
   test.each([
     [["--help", "--bad"], "Usage: openai-balance"],
-    [["--version", "--bad"], "15.1.0"],
+    [["--version", "--bad"], "19.0.0"],
   ])("rejects invalid options before running %s", async (argv) => {
     const recorder = createRecorder();
     await expect(main(mainOptions(recorder, { argv }))).resolves.toBe(false);

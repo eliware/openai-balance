@@ -1,6 +1,6 @@
 import { describe, expect, test } from "@jest/globals";
 
-import { formatNanoRows } from "../../src/summary/nano.mjs";
+import formatNanoRows from "../../src/summary/nano.mjs";
 
 describe("nano-dollar summary rows", () => {
   test("formats nano-dollar grant amounts", () => {

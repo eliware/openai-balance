@@ -1,6 +1,6 @@
 import { describe, expect, test } from "@jest/globals";
 
-import { createCliEventPolicy } from "../../../src/cli/handler/event-policy.mjs";
+import createCliEventPolicy from "../../../src/cli/handler/event-policy.mjs";
 
 describe("CLI event policy", () => {
   test("uses default dependencies for debug messages", () => {

@@ -1,6 +1,6 @@
 import { describe, expect, test } from "@jest/globals";
 
-import { getPackageVersionValue } from "../../src/version/value.mjs";
+import getPackageVersionValue from "../../src/version/value.mjs";
 
 describe("package version value", () => {
   test("returns a non-empty version string", () => {

@@ -1,5 +1,5 @@
-import { formatHelp } from "../help-format.mjs";
-import { loadPackageVersion } from "../version/loader.mjs";
+import formatHelp from "../help-format.mjs";
+import loadPackageVersion from "../version/loader.mjs";
 
 async function runCliCommand(flags, { scriptDir, log = console.log } = {}) {
   if (flags.help) {
@@ -15,4 +15,4 @@ async function runCliCommand(flags, { scriptDir, log = console.log } = {}) {
   return false;
 }
 
-export { runCliCommand };
+export default runCliCommand;

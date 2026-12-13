@@ -1,6 +1,6 @@
 import { describe, expect, test } from "@jest/globals";
 
-import { formatTable } from "../src/table.mjs";
+import formatTable from "../src/table.mjs";
 
 describe("table formatting", () => {
   test("aligns rows to the widest value in each column", () => {

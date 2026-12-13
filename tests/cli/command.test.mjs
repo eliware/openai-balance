@@ -1,6 +1,6 @@
 import { describe, expect, test } from "@jest/globals";
 
-import { runCliCommand } from "../../src/cli/command.mjs";
+import runCliCommand from "../../src/cli/command.mjs";
 import { repoRoot } from "../../test-fixtures/helpers.mjs";
 
 describe("CLI information commands", () => {
@@ -20,7 +20,7 @@ describe("CLI information commands", () => {
         { scriptDir: repoRoot, log: (value) => logs.push(value) },
       ),
     ).resolves.toBe(true);
-    expect(logs[0]).toBe("15.1.0");
+    expect(logs[0]).toBe("19.0.0");
   });
 
   test("reports when no information command applies", async () => {

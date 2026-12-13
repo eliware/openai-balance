@@ -1,6 +1,6 @@
 import { describe, expect, test } from "@jest/globals";
 
-import { normalizeSummaryGrants } from "../../src/summary/data.mjs";
+import normalizeSummaryGrants from "../../src/summary/data.mjs";
 
 describe("credit history data", () => {
   test("normalizes amounts and computes available credit", () => {

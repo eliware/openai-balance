@@ -1,6 +1,6 @@
 import { describe, expect, jest, test } from "@jest/globals";
 
-import { fail } from "../../../src/cli/handler/fail.mjs";
+import fail from "../../../src/cli/handler/fail.mjs";
 import { createRecorder } from "../../../test-fixtures/helpers.mjs";
 
 describe("fail helper", () => {

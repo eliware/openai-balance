@@ -1,6 +1,6 @@
-import { formatDate } from "../date-format.mjs";
-import { formatExpiry } from "../expiry-format.mjs";
-import { formatUsd } from "../format-utils.mjs";
+import formatDate from "../date-format.mjs";
+import formatExpiry from "../expiry-format.mjs";
+import formatUsd from "../format-utils.mjs";
 
 function formatUsdRows(grants) {
   return {
@@ -15,4 +15,4 @@ function formatUsdRows(grants) {
   };
 }
 
-export { formatUsdRows };
+export default formatUsdRows;

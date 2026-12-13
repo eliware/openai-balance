@@ -1,5 +1,5 @@
-import { normalizeGrantAmounts } from "./grant-amounts.mjs";
-import { isValidDateSeconds } from "../date/validation.mjs";
+import normalizeGrantAmounts from "./grant-amounts.mjs";
+import isValidDateSeconds from "../date/validation.mjs";
 
 function normalizeSummaryGrant(grant) {
   if (!isValidDateSeconds(grant.effective_at)) {
@@ -22,4 +22,4 @@ function normalizeSummaryGrant(grant) {
   };
 }
 
-export { normalizeSummaryGrant };
+export default normalizeSummaryGrant;

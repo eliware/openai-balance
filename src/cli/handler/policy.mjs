@@ -13,4 +13,4 @@ function createCliExitPolicy({
   };
 }
 
-export { createCliExitPolicy };
+export default createCliExitPolicy;

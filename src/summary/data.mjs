@@ -1,5 +1,5 @@
-import { normalizeSummaryGrant } from "./grant.mjs";
-import { getSummaryGrants } from "./validation.mjs";
+import normalizeSummaryGrant from "./grant.mjs";
+import getSummaryGrants from "./validation.mjs";
 
 function normalizeSummaryGrants(summary) {
   return getSummaryGrants(summary)
@@ -7,4 +7,4 @@ function normalizeSummaryGrants(summary) {
     .sort((first, second) => first.effectiveAt - second.effectiveAt);
 }
 
-export { normalizeSummaryGrants };
+export default normalizeSummaryGrants;

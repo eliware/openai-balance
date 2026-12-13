@@ -1,6 +1,6 @@
 import { describe, expect, test } from "@jest/globals";
 
-import { isValidEnvKey } from "../../src/env/key.mjs";
+import isValidEnvKey from "../../src/env/key.mjs";
 
 describe("environment key validation", () => {
   test.each(["A", "_PRIVATE", "value2"])("accepts key %s", (key) => {

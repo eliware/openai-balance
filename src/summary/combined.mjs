@@ -1,7 +1,7 @@
-import { formatDate } from "../date-format.mjs";
-import { formatExpiry } from "../expiry-format.mjs";
-import { formatUsd } from "../format-utils.mjs";
-import { formatNanoValue } from "../nano-dollar/format.mjs";
+import formatDate from "../date-format.mjs";
+import formatExpiry from "../expiry-format.mjs";
+import formatUsd from "../format-utils.mjs";
+import formatNanoValue from "../nano-dollar/format.mjs";
 
 function formatCombinedRows(grants) {
   return {
@@ -28,4 +28,4 @@ function formatCombinedRows(grants) {
   };
 }
 
-export { formatCombinedRows };
+export default formatCombinedRows;

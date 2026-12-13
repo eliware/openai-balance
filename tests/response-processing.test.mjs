@@ -1,6 +1,6 @@
 import { describe, expect, test } from "@jest/globals";
 
-import { processResponse } from "../src/response-processing.mjs";
+import processResponse from "../src/response-processing.mjs";
 
 describe("response processing", () => {
   test("returns the decoded summary for a successful response", async () => {

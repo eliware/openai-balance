@@ -4,4 +4,4 @@ function getConfigValue(name, envFile, envSource = process.env) {
   return envSource[name] ?? envFile[name];
 }
 
-export { getConfigValue };
+export default getConfigValue;

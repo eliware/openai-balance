@@ -1,6 +1,6 @@
 import { describe, expect, test } from "@jest/globals";
 
-import { formatExpiry } from "../src/expiry-format.mjs";
+import formatExpiry from "../src/expiry-format.mjs";
 
 describe("expiry formatting", () => {
   test.each([undefined, null])("uses never for missing expiry %s", (value) => {

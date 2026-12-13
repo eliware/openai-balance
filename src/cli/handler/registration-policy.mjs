@@ -1,4 +1,4 @@
-import { createCliEventPolicy } from "./event-policy.mjs";
+import createCliEventPolicy from "./event-policy.mjs";
 
 function createCliRegistrationPolicy({ processObj, stderr, setExitCode } = {}) {
   return {
@@ -7,4 +7,4 @@ function createCliRegistrationPolicy({ processObj, stderr, setExitCode } = {}) {
   };
 }
 
-export { createCliRegistrationPolicy };
+export default createCliRegistrationPolicy;

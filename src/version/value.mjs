@@ -5,4 +5,4 @@ function getPackageVersionValue(packageJson) {
   return packageJson.version;
 }
 
-export { getPackageVersionValue };
+export default getPackageVersionValue;

@@ -1,6 +1,6 @@
 import { describe, expect, test } from "@jest/globals";
 
-import { toOneLineMessage } from "../src/one-line-message.mjs";
+import toOneLineMessage from "../src/one-line-message.mjs";
 
 describe("one-line message formatter", () => {
   test("replaces one or more line breaks with one space", () => {

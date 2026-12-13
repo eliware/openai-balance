@@ -1,6 +1,6 @@
 import { describe, expect, test } from "@jest/globals";
 
-import { extractBalance } from "../src/balance.mjs";
+import extractBalance from "../src/balance.mjs";
 
 describe("balance extraction", () => {
   test("uses the available balance or paid balance", () => {

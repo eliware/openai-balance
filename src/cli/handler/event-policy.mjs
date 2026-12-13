@@ -1,5 +1,5 @@
-import { formatCliHandlerMessage } from "./message.mjs";
-import { createCliExitPolicy } from "./policy.mjs";
+import formatCliHandlerMessage from "./message.mjs";
+import createCliExitPolicy from "./policy.mjs";
 
 function createCliEventPolicy({ stderr = console.error, processObj, setExitCode } = {}) {
   const exitPolicy = createCliExitPolicy({ processObj, setExitCode });
@@ -15,4 +15,4 @@ function createCliEventPolicy({ stderr = console.error, processObj, setExitCode 
   };
 }
 
-export { createCliEventPolicy };
+export default createCliEventPolicy;

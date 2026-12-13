@@ -1,6 +1,6 @@
 import { describe, expect, test } from "@jest/globals";
 
-import { toNanoDollars } from "../../src/nano-dollar/value.mjs";
+import toNanoDollars from "../../src/nano-dollar/value.mjs";
 
 describe("nano-dollar conversion", () => {
   test.each([

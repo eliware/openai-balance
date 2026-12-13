@@ -1,7 +1,7 @@
 import { describe, expect, test } from "@jest/globals";
 import path from "node:path";
 
-import { getConfigPaths } from "../../src/config/paths.mjs";
+import getConfigPaths from "../../src/config/paths.mjs";
 
 describe("configuration paths", () => {
   test("returns script, home, and working directory paths in precedence order", () => {

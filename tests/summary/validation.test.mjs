@@ -1,6 +1,6 @@
 import { describe, expect, test } from "@jest/globals";
 
-import { getSummaryGrants } from "../../src/summary/validation.mjs";
+import getSummaryGrants from "../../src/summary/validation.mjs";
 
 describe("summary response validation", () => {
   test("returns the grant collection", () => {

@@ -7,4 +7,4 @@ function getConfigPaths({ cwd, scriptDir, homeDir }) {
   return paths;
 }
 
-export { getConfigPaths };
+export default getConfigPaths;

@@ -1,6 +1,6 @@
 import { describe, expect, test } from "@jest/globals";
 
-import { classifyResponse } from "../../src/response/classify.mjs";
+import classifyResponse from "../../src/response/classify.mjs";
 
 describe("response classification", () => {
   test.each([

@@ -1,6 +1,6 @@
 import { describe, expect, test } from "@jest/globals";
 
-import { formatUsdRows } from "../../src/summary/usd.mjs";
+import formatUsdRows from "../../src/summary/usd.mjs";
 
 describe("USD summary rows", () => {
   test("formats dates and USD grant amounts", () => {

@@ -7,4 +7,4 @@ function validateCliFlags(flags) {
   return null;
 }
 
-export { validateCliFlags };
+export default validateCliFlags;

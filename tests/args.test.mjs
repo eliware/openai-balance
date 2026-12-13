@@ -1,5 +1,5 @@
 import { describe, expect, test } from "@jest/globals";
-import { parseCliArgs } from "../src/args.mjs";
+import parseCliArgs from "../src/args.mjs";
 
 describe("cli args", () => {
   test("parseCliArgs detects help flags", () => {

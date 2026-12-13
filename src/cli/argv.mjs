@@ -4,4 +4,4 @@ function getCliArgs(argv, processArgv = process.argv) {
   return argv ?? processArgv.slice(2);
 }
 
-export { getCliArgs };
+export default getCliArgs;

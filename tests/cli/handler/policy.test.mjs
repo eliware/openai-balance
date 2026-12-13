@@ -1,6 +1,6 @@
 import { describe, expect, test } from "@jest/globals";
 
-import { createCliExitPolicy } from "../../../src/cli/handler/policy.mjs";
+import createCliExitPolicy from "../../../src/cli/handler/policy.mjs";
 
 describe("CLI exit policy", () => {
   test("sets the error exit code through the supplied setter", () => {

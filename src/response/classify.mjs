@@ -6,4 +6,4 @@ function classifyResponse(response) {
   return null;
 }
 
-export { classifyResponse };
+export default classifyResponse;

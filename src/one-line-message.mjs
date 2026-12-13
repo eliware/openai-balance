@@ -2,4 +2,4 @@ function toOneLineMessage(message) {
   return String(message).replace(/[\r\n]+/g, " ");
 }
 
-export { toOneLineMessage };
+export default toOneLineMessage;

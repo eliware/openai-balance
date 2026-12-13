@@ -4,4 +4,4 @@ function getSummaryGrants(summary) {
   return grants;
 }
 
-export { getSummaryGrants };
+export default getSummaryGrants;

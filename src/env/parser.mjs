@@ -1,4 +1,4 @@
-import { isValidEnvKey } from "./key.mjs";
+import isValidEnvKey from "./key.mjs";
 
 function unquoteEnvValue(value) {
   if (
@@ -24,4 +24,4 @@ function parseEnvContents(contents) {
   return env;
 }
 
-export { parseEnvContents };
+export default parseEnvContents;

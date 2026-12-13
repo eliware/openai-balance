@@ -2,7 +2,7 @@
 
 ## @eliware/openai-balance [![npm](https://img.shields.io/npm/v/@eliware/openai-balance)](https://www.npmjs.com/package/@eliware/openai-balance) [![License](https://img.shields.io/github/license/eliware/openai-balance)](https://github.com/eliware/openai-balance/blob/main/LICENSE) [![CI](https://github.com/eliware/openai-balance/actions/workflows/ci.yaml/badge.svg)](https://github.com/eliware/openai-balance/actions/workflows/ci.yaml)
 
-Show the current OpenAI credit balance in one terminal line.
+Lets OpenAI account users view available billing credits from a configured endpoint in a command-line tool.
 
 ## Table of Contents
 
@@ -15,7 +15,6 @@ Show the current OpenAI credit balance in one terminal line.
 - [Troubleshooting](#troubleshooting)
 - [Security](#security)
 - [Configuration](#configuration)
-- [Operations](#operations)
 - [Commands](#commands)
 - [Exit codes](#exit-codes)
 - [Support](#support)
@@ -63,11 +62,6 @@ Keep the bearer token secret. Use a placeholder token in examples.
 
 Set `ENDPOINT` and `AUTH_HEADER` in the shell or in a `.env` file.
 Read the [configuration guide](docs/configuration.md) for file paths and value order.
-
-## Operations
-
-The command makes one HTTPS request. It does not change account data.
-It stops the active request after SIGINT, SIGTERM, or SIGHUP.
 
 ## Commands
 

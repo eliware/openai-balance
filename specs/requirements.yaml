@@ -1,7 +1,7 @@
-version: "15.0"
+version: "19.0"
 description: Defines requirements for the OpenAI balance utility.
 directives:
-  - id: E-1140.0
+  - id: E-2030.0
     dos:
       - Keep balance queries read-only.
       - Preserve documented CLI behavior.

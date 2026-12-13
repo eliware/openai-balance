@@ -1,6 +1,6 @@
 import { describe, expect, test } from "@jest/globals";
 
-import { getConfigValue } from "../../src/config/values.mjs";
+import getConfigValue from "../../src/config/values.mjs";
 
 describe("configuration value lookup", () => {
   test("prefers process values and falls back to file values", () => {
