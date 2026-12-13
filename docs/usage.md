@@ -56,7 +56,7 @@ Run `openai-balance --version` to print the package version.
 
 Combine short options when they do not conflict. Use `-sn` to print the summary in nano dollars.
 Do not combine `-n` and `-c`. The command rejects this combination.
-When both options appear, the command prints summary output and ignores JSON mode.
+When `--summary` and `--json` appear together, the command prints summary output and ignores JSON mode.
 
 ## Output
 
@@ -65,7 +65,8 @@ USD values have two decimal places. Nano-dollar values equal USD multiplied by o
 
 JSON mode prints the full response body. It does not add a timestamp.
 Summary mode reads the `grants.data` array and prints grant, used, and available values.
-Summary rows show grant start and expiry dates. A null expiry value displays as `never`.
+Summary rows show grant start and expiry dates. The command sorts rows from oldest to newest by start date.
+A null expiry value displays as `never`.
 
 Balance mode needs a numeric `total_available` or `total_paid_available` field.
 Each summary grant needs numeric `effective_at`, `grant_amount`, and `used_amount` values.

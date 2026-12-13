@@ -4,9 +4,8 @@
 
 ### Changed
 
-- Sort credit history rows by start date.
-- Add a NAS Knit deployment target.
-- Set the launcher file's executable bit.
+- Sort credit history rows from oldest to newest by grant start date.
+- Update the package description and keywords for endpoint-based billing credit access.
 
 ## 15.0.1 — 2026-10-28
 
