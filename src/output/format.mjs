@@ -1,7 +1,7 @@
 import extractBalance from "../balance.mjs";
-import formatBalance from "../balance-format.mjs";
-import formatCombinedBalance from "../combined-balance-format.mjs";
-import formatNanoDollars from "../nano-balance-format.mjs";
+import formatBalance from "../balance/format.mjs";
+import formatCombinedBalance from "../balance/combined.mjs";
+import formatNanoDollars from "../balance/nano.mjs";
 import formatSummary from "../summary.mjs";
 
 function formatOutput(summary, flags) {

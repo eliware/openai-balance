@@ -1,6 +1,6 @@
 import { describe, expect, test } from "@jest/globals";
 
-import formatCombinedBalance from "../src/combined-balance-format.mjs";
+import formatCombinedBalance from "../../src/balance/combined.mjs";
 
 describe("combined balance formatter", () => {
   test("formats USD and nano-dollars", () => {

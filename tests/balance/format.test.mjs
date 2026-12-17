@@ -1,6 +1,6 @@
 import { describe, expect, test } from "@jest/globals";
 
-import formatBalance from "../src/balance-format.mjs";
+import formatBalance from "../../src/balance/format.mjs";
 
 describe("balance output formatters", () => {
   test("formats USD", () => {
