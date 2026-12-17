@@ -4,7 +4,8 @@
 
 ### Changed
 
-- Update shared dependencies and scope the test dependency overrides.
+- Reject redirects from the configured billing endpoint.
+- Cancel response reads when the command receives a shutdown signal.
 - Remove the NAS deployment target.
 
 ## 19.0.0 — 2026-12-13

@@ -16,6 +16,7 @@ Check that the shell does not override a valid `.env` value.
 
 Check the endpoint URL and network access.
 Check that the endpoint returns a 2xx HTTP status and a JSON body.
+Use the final billing URL because the command rejects redirects.
 The command sends one request. It does not retry a failed request.
 The command prints one error line and redacts credentials from unexpected errors.
 
@@ -27,8 +28,10 @@ Ask the endpoint owner to confirm the response format if both fields are missing
 ## Credit history is unavailable
 
 Summary mode needs an array at `grants.data`.
+Summary mode also needs a numeric balance field.
 Each grant needs a numeric `effective_at` value.
 Each grant needs an `expires_at` value that is numeric or `null`.
+
 Each non-null expiry date must be later than its start date.
 Each grant needs numeric `grant_amount` and `used_amount` values.
 Use default balance mode if the endpoint does not return grant history.
