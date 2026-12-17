@@ -27,6 +27,36 @@ describe("main orchestration", () => {
     }
   });
 
+  test("aborts response reading after headers arrive", async () => {
+    const recorder = createRecorder();
+    const processObj = new EventEmitter();
+    let startReading;
+    const reading = new Promise((resolve) => {
+      startReading = resolve;
+    });
+    const result = main(
+      mainOptions(recorder, {
+        processObj,
+        fetchFn: async (url, { signal }) =>
+          makeResponse({
+            json: () => {
+              startReading();
+              return new Promise((resolve, reject) =>
+                signal.addEventListener("abort", () => reject(Error("aborted"))),
+              );
+            },
+          }),
+      }),
+    );
+    await reading;
+    processObj.emit("SIGTERM");
+    await expect(result).resolves.toBe(false);
+    expect(recorder.exitCode).toBe(143);
+    expect(recorder.errors).toEqual([]);
+    expect(recorder.logs).toEqual([]);
+    expect(processObj.listenerCount("SIGTERM")).toBe(0);
+  });
+
   test.each([
     [["--help"], "Usage: openai-balance"],
     [["--version"], "19.2.0"],

@@ -4,6 +4,20 @@ import { EventEmitter } from "node:events";
 import requestSummary from "../src/request.mjs";
 
 describe("balance request lifecycle", () => {
+  test("discards a response when shutdown occurs during successful consumption", async () => {
+    const processObj = new EventEmitter();
+    const result = await requestSummary("https://example.com", "Bearer token", {
+      processObj,
+      fetchFn: async () => ({ status: 200 }),
+      consumeResponse: async (response) => {
+        processObj.emit("SIGINT");
+        return response;
+      },
+    });
+    expect(result).toBeNull();
+    expect(processObj.exitCode).toBe(130);
+  });
+
   test("sends authorization and JSON headers with an abort signal", async () => {
     const processObj = new EventEmitter();
     const calls = [];
@@ -19,6 +33,7 @@ describe("balance request lifecycle", () => {
       Accept: "application/json",
     });
     expect(calls[0][1].signal).toBeInstanceOf(AbortSignal);
+    expect(calls[0][1].redirect).toBe("error");
     expect(processObj.listenerCount("SIGINT")).toBe(0);
   });
 

@@ -76,10 +76,11 @@ Each non-null `expires_at` value must be later than `effective_at`.
 ## Request and shutdown
 
 The command sends one HTTPS request to `ENDPOINT`.
+The command rejects redirects to keep the request on the configured endpoint.
 It sends `AUTH_HEADER` as the `Authorization` header and requests JSON data.
 The command does not change billing settings or credit data.
 Use Ctrl+C to stop the command.
-The command aborts its active request after SIGINT, SIGTERM, or SIGHUP.
+The command aborts its active request or response read after SIGINT, SIGTERM, or SIGHUP.
 
 ## Exit codes
 

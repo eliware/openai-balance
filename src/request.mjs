@@ -9,6 +9,7 @@ async function requestSummary(
   {
     fetchFn = fetch,
     processObj = process,
+    consumeResponse = (response) => response,
     setExitCode = (code) => {
       processObj.exitCode = code;
     },
@@ -20,10 +21,12 @@ async function requestSummary(
   });
 
   try {
-    return await fetchSummary(endpoint, authHeader, {
+    const response = await fetchSummary(endpoint, authHeader, {
       signal: cancellation.signal,
       fetchFn,
     });
+    const result = await consumeResponse(response);
+    return cancellation.wasInterrupted() ? null : result;
   } catch (error) {
     if (cancellation.wasInterrupted()) return null;
     throw error;

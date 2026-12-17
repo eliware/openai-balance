@@ -50,14 +50,13 @@ async function main({
       return false;
     }
 
-    const response = await requestSummary(endpoint, authHeader, {
+    const result = await requestSummary(endpoint, authHeader, {
       fetchFn,
       processObj,
       setExitCode,
+      consumeResponse: processResponse,
     });
-    if (response === null) return false;
-
-    const result = await processResponse(response);
+    if (result === null) return false;
     if (result.error) {
       reportFailure(result.error);
       return false;

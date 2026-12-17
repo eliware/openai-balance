@@ -19,7 +19,11 @@ describe("summary fetch transport", () => {
     expect(calls).toEqual([
       [
         "https://example.com",
-        { headers: { Authorization: "Bearer token", Accept: "application/json" }, signal },
+        {
+          headers: { Authorization: "Bearer token", Accept: "application/json" },
+          redirect: "error",
+          signal,
+        },
       ],
     ]);
   });
