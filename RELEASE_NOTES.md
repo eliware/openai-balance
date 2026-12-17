@@ -1,5 +1,12 @@
 # Release Notes
 
+## 19.2.0 — 2026-12-16
+
+### Changed
+
+- Update shared dependencies and scope the test dependency overrides.
+- Remove the NAS deployment target.
+
 ## 19.0.0 — 2026-12-13
 
 ### Changed
