@@ -10,7 +10,7 @@ Keep this CLI read-only. Do not publish or deploy during validation.
 
 ## Layout
 
-Keep source files in `src/`, launchers in `bin/`, tests in `tests/`, fixtures in `test-fixtures/`, and examples in `examples/`.
+Keep source files in `src/`, launchers in `bin/`, tests in `tests/`, fixtures in `test-fixtures/`.
 
 ## Development
 

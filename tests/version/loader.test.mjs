@@ -5,7 +5,7 @@ import loadPackageVersion from "../../src/version/loader.mjs";
 describe("package version loader", () => {
   const readFile = jest.fn(async () => '{"version":"15.1.0"}');
   test.each([
-    ["default dependencies", undefined, "19.2.0"],
+    ["default dependencies", undefined, "20.1.0"],
     ["an injected reader", { scriptDir: "package-root", readFile }, "15.1.0"],
   ])("loads the package version with %s", async (dependencyName, options, expected) => {
     await expect(loadPackageVersion(options)).resolves.toBe(expected);

@@ -1,6 +1,6 @@
 {
   "name": "@eliware/openai-balance",
-  "version": "19.2.0",
+  "version": "20.1.0",
   "type": "module",
   "description": "Lets OpenAI account users view available billing credits from a configured endpoint in a command-line tool.",
   "keywords": [
@@ -17,7 +17,6 @@
     "access": "public",
     "provenance": true
   },
-  "main": "./src/index.mjs",
   "bin": {
     "openai-balance": "./bin/openai-balance.mjs"
   },
@@ -30,7 +29,6 @@
     "RELEASE_NOTES.md",
     "bin/",
     "specs/",
-    "examples/",
     ".env.example"
   ],
   "scripts": {
@@ -46,10 +44,10 @@
     "node": ">=26"
   },
   "dependencies": {
-    "@eliware/common": "^19.2.0"
+    "@eliware/common": "^20.1.0"
   },
   "devDependencies": {
-    "@eliware/test": "^19.2.0"
+    "@eliware/test": "^20.1.0"
   },
   "jest": {
     "testEnvironment": "node",
@@ -105,9 +103,6 @@
       "cli",
       "npm-published"
     ]
-  },
-  "exports": {
-    ".": "./src/index.mjs"
   },
   "overrides": {
     "@eliware/test": {

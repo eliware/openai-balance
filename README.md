@@ -41,7 +41,7 @@ Read the [usage guide](docs/usage.md) and [release notes](RELEASE_NOTES.md).
 
 ## Development
 
-Read [documentation](docs/README.md), [examples](examples/README.md), and [specifications](specs/README.md).
+Read [documentation](docs/README.md), and [specifications](specs/README.md).
 
 ## Testing
 
