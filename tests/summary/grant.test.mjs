@@ -3,6 +3,10 @@ import { describe, expect, test } from "@jest/globals";
 import normalizeSummaryGrant from "../../src/summary/grant.mjs";
 
 describe("summary grant normalization", () => {
+  test("rejects null grants as malformed credit history", () => {
+    expect(() => normalizeSummaryGrant(null)).toThrow("malformed credit history");
+  });
+
   test("normalizes numeric amounts and calculates available credit", () => {
     expect(
       normalizeSummaryGrant({

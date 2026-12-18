@@ -2,7 +2,7 @@ import normalizeGrantAmounts from "./grant-amounts.mjs";
 import isValidDateSeconds from "../date/validation.mjs";
 
 function normalizeSummaryGrant(grant) {
-  if (!isValidDateSeconds(grant.effective_at)) {
+  if (!grant || !isValidDateSeconds(grant.effective_at)) {
     throw new Error("malformed credit history");
   }
   if (grant.expires_at !== null && !isValidDateSeconds(grant.expires_at)) {

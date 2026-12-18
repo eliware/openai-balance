@@ -1,7 +1,6 @@
 function formatTable(headers, rows) {
   const widths = headers.map((header, index) => {
-    const cellWidths = rows.map((row) => String(row[index]).length);
-    return Math.max(header.length, ...cellWidths);
+    return rows.reduce((width, row) => Math.max(width, String(row[index]).length), header.length);
   });
   const renderRow = (row) =>
     row.map((cell, index) => String(cell).padEnd(widths[index])).join(" | ");
