@@ -5,7 +5,7 @@ function formatTable(headers, rows) {
   const renderRow = (row) =>
     row.map((cell, index) => String(cell).padEnd(widths[index])).join(" | ");
   const separator = widths.map((width) => "-".repeat(width)).join("-|-");
-  return [renderRow(headers), separator, ...rows.map(renderRow)].join("\n");
+  return [renderRow(headers), separator].concat(rows.map(renderRow)).join("\n");
 }
 
 export default formatTable;
