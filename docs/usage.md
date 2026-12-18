@@ -28,6 +28,8 @@ Read [Configuration](configuration.md) for supported `.env` files and value orde
 
 ## Run
 
+This package provides a command-line interface. Use the commands in this guide to access its functions.
+
 Run the command with no options to print the current balance:
 
 ```sh

@@ -2,9 +2,16 @@
 
 ## 20.1.0 — 2026-12-17
 
+### Breaking changes
+
+- Remove the package API and examples. Use the `openai-balance` CLI to view balances.
+- Replace imports from `@eliware/openai-balance` with CLI commands. The package no longer exports JavaScript helpers.
+
 ### Changed
 
 - Update shared runtime and test dependencies to 20.1.0.
+- Report malformed credit history for null grants.
+- Format large credit tables without exceeding function argument limits.
 
 ## 19.2.0 — 2026-12-16
 
