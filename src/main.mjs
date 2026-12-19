@@ -1,5 +1,5 @@
 import parseCliArgs from "./args.mjs";
-import loadConfigEnvFile from "./config.mjs";
+import loadConfigEnvFile from "./config/loader.mjs";
 import getConfigValue from "./config/values.mjs";
 import handleCliValidation from "./cli/validation-handler.mjs";
 import runCliCommand from "./cli/command.mjs";

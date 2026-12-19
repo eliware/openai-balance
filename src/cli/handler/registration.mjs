@@ -1,7 +1,7 @@
 import process from "node:process";
 
 import { registerHandlers } from "@eliware/common";
-import createCliRegistrationPolicy from "./handler/registration-policy.mjs";
+import createCliRegistrationPolicy from "./registration-policy.mjs";
 
 function registerCliHandlers({
   processObj = process,

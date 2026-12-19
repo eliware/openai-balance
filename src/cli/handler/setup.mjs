@@ -1,6 +1,6 @@
 import process from "node:process";
 
-import registerCliHandlers from "../handlers.mjs";
+import registerCliHandlers from "./registration.mjs";
 
 function setupCliHandlers({
   processObj = process,

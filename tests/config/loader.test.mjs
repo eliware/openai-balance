@@ -1,7 +1,7 @@
 import { describe, expect, test } from "@jest/globals";
 import path from "node:path";
 
-import loadConfigEnvFile from "../src/config.mjs";
+import loadConfigEnvFile from "../../src/config/loader.mjs";
 
 describe("configuration loading", () => {
   test("applies script, home, and working directory precedence", async () => {
