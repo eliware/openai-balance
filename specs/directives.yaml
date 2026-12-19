@@ -1,4 +1,4 @@
-version: "20.1"
+version: "21.0"
 description: Defines repository maintenance and release boundaries.
 directives:
   - id: E-2030.2

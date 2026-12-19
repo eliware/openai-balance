@@ -59,7 +59,7 @@ describe("main orchestration", () => {
 
   test.each([
     [["--help"], "Usage: openai-balance"],
-    [["--version"], "20.1.0"],
+    [["--version"], "21.0.0"],
   ])("prints information for %s", async (argv, expected) => {
     const recorder = createRecorder();
     await expect(main(mainOptions(recorder, { argv }))).resolves.toBe(true);
@@ -68,7 +68,7 @@ describe("main orchestration", () => {
 
   test.each([
     [["--help", "--bad"], "Usage: openai-balance"],
-    [["--version", "--bad"], "20.1.0"],
+    [["--version", "--bad"], "21.0.0"],
   ])("rejects invalid options before running %s", async (argv) => {
     const recorder = createRecorder();
     await expect(main(mainOptions(recorder, { argv }))).resolves.toBe(false);

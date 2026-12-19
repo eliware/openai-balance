@@ -20,7 +20,7 @@ describe("CLI information commands", () => {
         { scriptDir: repoRoot, log: (value) => logs.push(value) },
       ),
     ).resolves.toBe(true);
-    expect(logs[0]).toBe("20.1.0");
+    expect(logs[0]).toBe("21.0.0");
   });
 
   test("reports when no information command applies", async () => {
