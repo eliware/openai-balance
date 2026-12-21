@@ -1,6 +1,6 @@
 {
   "name": "@eliware/openai-balance",
-  "version": "21.0.0",
+  "version": "24.0.0",
   "type": "module",
   "description": "Lets OpenAI account users view available billing credits from a configured endpoint in a command-line tool.",
   "keywords": [
@@ -44,10 +44,10 @@
     "node": ">=26"
   },
   "dependencies": {
-    "@eliware/common": "^21.0.0"
+    "@eliware/common": "^24.0.0"
   },
   "devDependencies": {
-    "@eliware/test": "^21.0.0"
+    "@eliware/test": "^24.0.0"
   },
   "jest": {
     "testEnvironment": "node",
