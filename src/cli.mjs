@@ -1,5 +1,4 @@
 import isCliEntryPoint from "./cli/entry.mjs";
-import toRealFileUrl from "./real-file-url.mjs";
 import runCli from "./cli/runner.mjs";
 
 async function cli({
@@ -17,5 +16,4 @@ async function cli({
   return false;
 }
 
-export { toRealFileUrl };
 export default cli;

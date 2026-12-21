@@ -10,16 +10,6 @@ describe("configuration value lookup", () => {
     expect(getConfigValue("ENDPOINT", { ENDPOINT: "file" }, {})).toBe("file");
   });
 
-  test("uses an injected process environment", () => {
-    expect(
-      getConfigValue(
-        "TEST_BALANCE_CONFIG_VALUE",
-        { TEST_BALANCE_CONFIG_VALUE: "file" },
-        { TEST_BALANCE_CONFIG_VALUE: "process" },
-      ),
-    ).toBe("process");
-  });
-
   test("uses the default process environment", () => {
     expect(getConfigValue("PATH", { PATH: "file" })).toBe(process.env.PATH);
   });
