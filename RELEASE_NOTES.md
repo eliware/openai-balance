@@ -1,5 +1,14 @@
 # Release Notes
 
+## 27.0.0 — 2026-12-29
+
+### Changed
+
+- Update shared runtime and test dependencies to 27.0.0.
+- Use notification-only Knit workflows for pushes and version tags.
+- Remove Windows support claims and tests for Enterprise Linux support.
+- Use lowercase eliware project names in reader-facing prose.
+
 ## 24.0.0 — 2026-12-21
 
 ### Changed
@@ -88,7 +97,7 @@
 - Require valid grant dates before summary output.
 - Require a valid HTTPS URL for `ENDPOINT` before sending credentials.
 - Ignore invalid environment variable names in `.env` files.
-- Update package checks and CI workflows to use Eliware conventions.
+- Update package checks and CI workflows to use eliware conventions.
 - Update `@eliware/common` and `@eliware/test` to version 12.
 - Add the Knit deployment workflow for `/eliware/openai-balance`.
 

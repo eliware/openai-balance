@@ -6,7 +6,7 @@ directives:
       - Use Node.js 26 or later with native ESM.
       - Run validation through eliware-test.
       - Keep only dependencies for maintained runtime and validation needs.
-      - Use shared Eliware APIs for redaction and signal handling.
+      - Use shared eliware APIs for redaction and signal handling.
       - Keep source modules and matching tests under src/ and tests/.
       - Keep examples safe and use placeholder credentials.
       - Inspect package contents before publication.
